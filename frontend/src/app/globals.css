@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 240 4.9% 83.9%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+  }
+
+  * {
+    @apply border-zinc-800;
+  }
+
+  body {
+    @apply bg-zinc-950 text-zinc-100;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* React Flow dark theme overrides */
+.react-flow__background {
+  background-color: rgb(9 9 11);
+}
+
+.react-flow__edge-path {
+  stroke: rgb(63 63 70);
+}
+
+.react-flow__edge.active .react-flow__edge-path {
+  stroke: #6366f1;
+  stroke-width: 2;
+}
+
+.react-flow__controls {
+  background: rgb(24 24 27);
+  border-color: rgb(63 63 70);
+}
+
+.react-flow__controls button {
+  background: rgb(24 24 27);
+  border-bottom-color: rgb(63 63 70);
+  fill: rgb(161 161 170);
+}
+
+.react-flow__controls button:hover {
+  background: rgb(39 39 42);
+}
+
+.react-flow__minimap {
+  background: rgb(24 24 27);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgb(63 63 70); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgb(82 82 91); }
+
+/* Timeline scrubber */
+.timeline-segment {
+  transition: opacity 0.15s, transform 0.15s;
+}
+.timeline-segment:hover {
+  opacity: 0.85;
+  transform: scaleY(1.1);
+}
+.timeline-segment.active {
+  transform: scaleY(1.15);
+  box-shadow: 0 0 8px currentColor;
+}
+
+/* JSON viewer */
+.json-view {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
